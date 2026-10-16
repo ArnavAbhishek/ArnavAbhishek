@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-# 💫 About Me:
-Final year undergrad @IIT Delhi<br>Currently working on machine learning and probabilistic modelling<br>Fun fact- I share a birthday with Kim Jong Un
+# About Me:
+Final year undergrad @IIT Delhi<br>Currently working on machine learning and probabilistic modelling<br>Fun fact: I share a birthday with Kim Jong Un
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
